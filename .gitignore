@@ -1,0 +1,17 @@
+# Environment and secrets
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output
+generated-image.jpg
+generated-image.png
+*.tmp
+
+# Local draft content (do not push)
+post.md
