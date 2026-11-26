@@ -6,7 +6,9 @@ This is not an official Runpod project.
 
 ## Preview
 
-- TODO: Add a screenshot or short recording of a successful run and the generated `generated-image.jpg` output (no verified asset is available in this repository yet).
+![Generated image from a successful Runpod Flux Schnell request: a golden retriever playing fetch on a sunny beach](generated-image.jpg)
+
+*Output from a successful live test (2026-11-26, Flux Schnell `/runsync`, 1024x1024 JPEG).*
 
 ## What you'll learn
 
@@ -152,7 +154,7 @@ runpod-image-demo/
 └── README.md           # Setup, usage, troubleshooting, and project notes
 ```
 
-Generated at runtime (not committed by default): `generated-image.jpg`.
+Generated output example included in this repo for preview: `generated-image.jpg`. Regenerating the script overwrites this file.
 
 ## Troubleshooting
 

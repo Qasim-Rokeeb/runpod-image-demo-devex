@@ -9,7 +9,6 @@ __pycache__/
 venv/
 
 # Generated output
-generated-image.jpg
 generated-image.png
 *.tmp
 
